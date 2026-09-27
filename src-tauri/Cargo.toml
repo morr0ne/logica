@@ -2,7 +2,7 @@
 name = "logica"
 version = "0.1.0"
 description = "A logic circuit simulator"
-authors = ["Matilde Morrone <contact@morrone.dev>"]
+authors = ["Matilde Morrone <contact@rosymati.com>"]
 license = "Apache-2.0"
 repository = ""
 edition = "2021"
